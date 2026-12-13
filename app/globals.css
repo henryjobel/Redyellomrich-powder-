@@ -1,11 +1,6 @@
-@import url("https://fonts.googleapis.com/css2?family=Chewy&family=Poppins:wght@300;400;500;600;700;800&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Chewy&family=Poppins:wght@400;500;600;700;800&display=swap');
 @tailwind base; @tailwind components; @tailwind utilities;
 html{scroll-behavior:smooth}
-body{font-family:Poppins,system-ui,sans-serif;color:#292929;background:#fff}
-@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.1)}}
-@keyframes pop{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:scale(1)}}
-.animate-fadeUp{animation:fadeUp .7s ease both}
-.animate-kenburns{animation:kenburns 7s ease both}
-.animate-pop{animation:pop .35s ease both}
-.no-scrollbar::-webkit-scrollbar{display:none}.no-scrollbar{scrollbar-width:none}
+body{background:#120a05;color:#fff6e8;font-family:Poppins,sans-serif;overflow-x:hidden}
+.perspective{perspective:1200px}
+.preserve-3d{transform-style:preserve-3d}
