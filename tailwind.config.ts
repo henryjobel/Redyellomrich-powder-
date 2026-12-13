@@ -1,2 +1,11 @@
 import type { Config } from "tailwindcss";
-export default { content:["./app/**/*.{ts,tsx}","./components/**/*.{ts,tsx}"], theme:{extend:{colors:{ink:"#120a05",cream:"#fff6e8",turmeric:"#f5a400",chili:"#d92b1f",leaf:"#3f7d2c"},fontFamily:{display:["Chewy","cursive"],body:["Poppins","sans-serif"]}}}, plugins:[] } satisfies Config;
+const config: Config = {
+  content: ["./app/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}"],
+  theme: { extend: {
+    colors: { brand:{DEFAULT:"#f4a300",dark:"#d98e00"}, brown:{DEFAULT:"#a64b00",dark:"#7c3600"}, ink:"#292929", cream:"#fdf6e9" },
+    fontFamily: { display:["Chewy","cursive"], body:["Poppins","system-ui","sans-serif"] },
+    boxShadow:{card:"0 8px 30px rgba(0,0,0,.08)"}
+  }},
+  plugins: [],
+};
+export default config;

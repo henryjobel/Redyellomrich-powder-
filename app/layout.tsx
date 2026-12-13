@@ -1,3 +1,16 @@
+import type { Metadata } from "next";
 import "./globals.css";
-export const metadata={title:"Shuddho Moshla — Holud, Morich, Dhonia Gura",description:"Premium pure spice powders: Holud Gura, Morich Gura, Dhonia Gura, Shahi Moshla."};
-export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="bn"><body>{children}</body></html>}
+import {CartProvider} from "@/components/CartContext";
+
+export const metadata: Metadata = {
+  title: "Waffy — Herbs & Organic Spices",
+  description: "Fresh herbs and organic spices for your kitchen. Dried seeds, spicy masalas and more.",
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en">
+      <body className="font-body antialiased"><CartProvider>{children}</CartProvider></body>
+    </html>
+  );
+}
