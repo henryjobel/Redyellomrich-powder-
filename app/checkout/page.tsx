@@ -7,7 +7,7 @@ import {money} from "@/components/data";
 const input="w-full rounded-lg border border-stone-300 px-4 py-3 outline-none transition focus:border-brand";
 export default function CheckoutPage(){
  const{items,subtotal,clear}=useCart();const[pay,setPay]=useState("cod");const[done,setDone]=useState(false);
- const shipping=items.length?60:0;const total=subtotal+shipping;
+ const shipping=items.length?120:0;const total=subtotal+shipping;
  const submit=(e:FormEvent)=>{e.preventDefault();setDone(true);clear();};
  return(<ShopShell title="Checkout" crumb="Checkout">
   <section className="mx-auto max-w-[1200px] px-4 py-14 sm:px-10">

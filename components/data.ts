@@ -22,4 +22,4 @@ export const team=[{name:"Ethelyn Hilaire",slug:"ethelyn-hilaire",rating:4.5,rev
 export const posts=[{title:"Black pepper powder",img:SD},{title:"The full cardamom",img:SP}];
 
 export const bySlug=(slug:string)=>products.find(p=>p.slug===slug);
-export const money=(n:number)=>"$"+n.toFixed(2);
+export const money=(n:number)=>"৳"+n.toLocaleString("en-IN");

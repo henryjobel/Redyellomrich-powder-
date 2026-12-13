@@ -56,7 +56,7 @@ export function Selected(){
    <div className="relative min-h-[560px] overflow-hidden bg-[#fafafa]">
     <div className="relative z-10 p-9">
      <h3 className="font-display text-[40px] leading-[1.15] text-brown">20% OFF<br/>Selected Products</h3>
-     <p className="mt-4 text-lg uppercase leading-snug text-ink">Pay with wallet &amp;<br/><span className="font-bold">Get 50 Cashback</span></p>
+     <p className="mt-4 text-lg uppercase leading-snug text-ink">Pay with wallet &amp;<br/><span className="font-bold">Get ৳50 Cashback</span></p>
      <a href="/collections/all" className={`${btn} mt-6 border-brown text-ink hover:bg-brown hover:text-white`}>Shop Now</a>
     </div>
     <img src={BT} alt="" className="absolute bottom-0 left-0 h-[58%] w-full object-cover"/>
@@ -106,8 +106,25 @@ export function Blog(){
  </div></section>);
 }
 export function Features(){
- const f=[["Money Back Guarantee","Not happy with your order? We make it right, no questions asked."],["Free Shipping","Free delivery on orders over $50, anywhere in the country."],["24/7 Customer Service","Real people, ready to help you day or night, every day."]];
+ const f=[["Money Back Guarantee","Not happy with your order? We make it right, no questions asked."],["Free Shipping","Free delivery on orders over ৳1,000, anywhere in Bangladesh."],["24/7 Customer Service","Real people, ready to help you day or night, every day."]];
  return(<section className="border-t bg-white py-14"><div className="mx-auto grid max-w-[1400px] gap-10 px-6 sm:px-10 md:grid-cols-3">
   {f.map(([t,d])=>(<div key={t} className="text-center"><h3 className="font-display text-[26px] text-brown">{t}</h3><p className="mx-auto mt-2 max-w-sm text-[15px] leading-relaxed text-ink/70">{d}</p></div>))}
  </div></section>);
+}
+
+export function VisionMission(){
+ const cards=[
+  {icon:"◉",title:"Our Vision",text:"Every Bangladeshi family cooks with pure, honest spices — no colour, no mixing, no compromise. We want holud, morich and everyday masala to taste the way they did in our grandmothers' kitchens."},
+  {icon:"✦",title:"Our Mission",text:"We source quality raw spices, grind and pack them hygienically in small batches, and deliver them fresh to your door at a fair price in taka — so healthy, flavourful food is easy for every home."}];
+ return(<section className="bg-cream px-6 py-20 sm:px-16 lg:px-24">
+  <div className="mx-auto max-w-6xl text-center">
+   <p className="text-sm font-bold uppercase tracking-[0.3em] text-brand">Pure Spices, Honest Promise</p>
+   <h2 className="mt-3 font-display text-5xl text-brown">Vision &amp; Mission</h2>
+   <div className="mx-auto mt-4 h-1 w-24 rounded bg-brand"/>
+   <div className="mt-12 grid gap-8 text-left md:grid-cols-2">
+    {cards.map(c=>(<div key={c.title} className="rounded-3xl border-2 border-brand/40 bg-white p-9 shadow-xl shadow-orange-900/5 transition hover:-translate-y-1 hover:shadow-2xl">
+     <span className="grid h-16 w-16 place-items-center rounded-full bg-brown text-3xl text-brand">{c.icon}</span>
+     <h3 className="mt-6 font-display text-4xl text-brown">{c.title}</h3>
+     <p className="mt-4 leading-relaxed text-stone-600">{c.text}</p></div>))}
+   </div></div></section>);
 }

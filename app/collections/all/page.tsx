@@ -23,7 +23,7 @@ export default function CollectionPage(){
     </ul>
     <h3 className="mt-8 font-display text-2xl text-brown">Filter by Price</h3>
     <input type="range" min={200} max={900} step={10} value={max} onChange={e=>setMax(+e.target.value)} className="mt-4 w-full accent-[#a64b00]"/>
-    <p className="mt-2 text-sm text-stone-600">Up to <strong className="text-brown">${max}</strong></p>
+    <p className="mt-2 text-sm text-stone-600">Up to <strong className="text-brown">৳{max.toLocaleString("en-IN")}</strong></p>
     <button onClick={()=>{setCat("all");setMax(900);}} className="mt-5 rounded-full border-2 border-brown px-6 py-2 text-sm font-medium text-brown transition hover:bg-brown hover:text-white">Clear Filters</button>
     <img src="/images/spice-bowls-top.jpg" alt="" className="mt-8 aspect-square w-full rounded-full object-cover"/>
    </aside>

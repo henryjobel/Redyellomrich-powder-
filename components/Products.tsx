@@ -24,7 +24,7 @@ export function ProductCard({p}:{p:Product}){
    </div>
   </div>
   <h3 className="mt-8 text-center font-display text-[22px] text-brown"><Link href={`/products/${p.slug}`} className="hover:text-brand">{p.name}</Link></h3>
-  <p className="mt-2 text-center text-[17px] font-medium">${p.price.toFixed(2)}{p.old&&<span className="ml-2 text-sm text-stone-400 line-through">${p.old.toFixed(2)}</span>}</p>
+  <p className="mt-2 text-center text-[17px] font-medium">৳{p.price.toLocaleString("en-IN")}{p.old&&<span className="ml-2 text-sm text-stone-400 line-through">৳{p.old.toLocaleString("en-IN")}</span>}</p>
  </article>);
 }
 export default function Products(){
