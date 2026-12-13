@@ -6,7 +6,7 @@ export default function Overlays(){
  return(<>
   {popup&&<div className="fixed inset-0 z-[60] grid place-items-center bg-black/70 p-4" onClick={()=>setPopup(false)}>
    <div className="animate-pop relative w-full max-w-[680px] overflow-hidden shadow-2xl" onClick={e=>e.stopPropagation()}>
-    <img src="/images/morich-gura.jpg" alt="" className="absolute inset-0 h-full w-full object-cover"/>
+    <img src="/images/spice-bowls-top.jpg" alt="" className="absolute inset-0 h-full w-full object-cover"/>
     <button aria-label="Close" onClick={()=>setPopup(false)} className="absolute right-3 top-3 z-10 grid h-9 w-9 place-items-center rounded-full border-2 border-brown bg-white/80 text-lg text-brown">✕</button>
     <div className="relative mx-6 my-10 bg-[#c75b00]/90 px-6 py-12 text-center text-white sm:mx-12 sm:px-14">
      <h2 className="font-display text-4xl sm:text-[42px]">Get to know the latest offers</h2>

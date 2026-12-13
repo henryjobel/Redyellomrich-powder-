@@ -1,9 +1,9 @@
 "use client";
 import {useEffect,useState} from "react";
 const slides=[
-{title:"Herbs & Spices",sub:"FLAT 10% OFF",img:"/images/morich-gura.jpg"},
-{title:"The choice of chefs",sub:"15% OFF ON SPICES",img:"/images/holud-gura.jpg"},
-{title:"All Organic Spices...",sub:"20% OFF ALL PRODUCTS",img:"/images/morich-gura.jpg"}];
+{title:"Herbs & Spices",sub:"FLAT 10% OFF",img:"/images/spices-hero.jpg"},
+{title:"The choice of chefs",sub:"15% OFF ON SPICES",img:"/images/spices-dark.jpg"},
+{title:"All Organic Spices...",sub:"20% OFF ALL PRODUCTS",img:"/images/spice-bowls-top.jpg"}];
 export default function Hero(){
  const[i,setI]=useState(0);
  useEffect(()=>{const t=setInterval(()=>setI(v=>(v+1)%slides.length),6000);return()=>clearInterval(t)},[]);

@@ -14,7 +14,7 @@ export function ProductCard({p,onAdd}:{p:Product;onAdd:()=>void}){
  return(<article className="group relative flex h-full flex-col border border-transparent bg-white px-4 pb-8 pt-6 shadow-card transition duration-300 hover:border-brand">
   {p.sale&&<span className="absolute left-3 top-3 z-10 grid h-9 w-9 place-items-center rounded-full bg-brown text-[10px] font-semibold text-white">Sale</span>}
   <div className="relative mx-auto aspect-square w-full max-w-[230px]">
-   <img src={p.img} alt={p.name} style={{filter:p.hue}} className="h-full w-full rounded-full object-cover"/>
+   <img src={p.img} alt={p.name} style={{filter:p.hue,objectPosition:p.pos}} className="h-full w-full rounded-full object-cover"/>
    <div className="absolute inset-0 flex items-center justify-center gap-2 opacity-0 transition duration-300 group-hover:opacity-100">
     {icons.map((ic,idx)=>(<button key={idx} aria-label={idx===0?"Add to cart":idx===2?"Wishlist":"View"}
       onClick={()=>{if(idx===0)onAdd();if(idx===2)setWish(!wish)}}
@@ -31,8 +31,8 @@ export default function Products({onAdd}:{onAdd:()=>void}){
  const max=Math.max(0,list.length-5);
  const move=(d:number)=>setIdx(v=>Math.min(max,Math.max(0,v+d)));
  return(<section id="products" className="relative overflow-hidden bg-white py-20">
-  <img src="/images/morich-gura.jpg" alt="" className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full object-cover opacity-90"/>
-  <img src="/images/holud-gura.jpg" alt="" className="pointer-events-none absolute -left-28 bottom-0 h-72 w-72 rounded-full object-cover opacity-80"/>
+  <img src="/images/spice-spoons.jpg" alt="" className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full object-cover opacity-90"/>
+  <img src="/images/spices-hero.jpg" alt="" className="pointer-events-none absolute -left-28 bottom-0 h-72 w-72 rounded-full object-cover opacity-80"/>
   <div className="relative mx-auto max-w-[1500px] px-4 sm:px-10">
    <SectionTitle title="Best Products" sub="Fresh, handpicked spices packed for your kitchen."/>
    <div className="mb-12 flex justify-center gap-5">

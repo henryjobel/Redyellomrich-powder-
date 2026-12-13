@@ -4,7 +4,7 @@ const cols:[string,string[]][]=[
 ["Information",["Search Terms","Advanced Search","Help & Faq's","Store Location","Orders & Returns"]]];
 export default function Footer(){
  return(<footer className="relative overflow-hidden bg-[#101410] text-stone-200">
-  <img src="/images/morich-gura.jpg" alt="" className="absolute inset-0 h-full w-full object-cover opacity-25" style={{filter:"brightness(.5)"}}/>
+  <img src="/images/spices-dark.jpg" alt="" className="absolute inset-0 h-full w-full object-cover opacity-25" style={{filter:"brightness(.5)"}}/>
   <div className="relative mx-auto grid max-w-[1500px] gap-12 px-6 py-20 sm:px-12 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr_1.4fr]">
    <div>
     <h4 className="font-display text-[28px] text-brand">About us</h4>
