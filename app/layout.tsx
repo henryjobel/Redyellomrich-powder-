@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import {CartProvider} from "@/components/CartContext";
 
 export const metadata: Metadata = {
   title: "Waffy — Herbs & Organic Spices",
@@ -9,7 +10,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body className="font-body antialiased">{children}</body>
+      <body className="font-body antialiased"><CartProvider>{children}</CartProvider></body>
     </html>
   );
 }

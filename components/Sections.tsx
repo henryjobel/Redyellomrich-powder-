@@ -4,7 +4,7 @@ import {SectionTitle} from "./Products";
 const H="/images/holud-gura.jpg",M="/images/morich-gura.jpg",SH="/images/spices-hero.jpg",BT="/images/spice-bowls-top.jpg",SD="/images/spices-dark.jpg",SP="/images/spice-spoons.jpg";
 const btn="inline-block rounded-full border px-8 py-3 text-[15px] transition";
 function Tile({name,img,hue,pos="50% 50%",tall=false}:{name:string;img:string;hue:string;pos?:string;tall?:boolean}){
- return(<a href="#products" className={`group relative block overflow-hidden ${tall?"h-full min-h-[420px]":"aspect-[4/3]"}`}>
+ return(<a href="/collections/all" className={`group relative block overflow-hidden ${tall?"h-full min-h-[420px]":"aspect-[4/3]"}`}>
   <img src={img} alt={name} style={{filter:hue,objectPosition:pos}} className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-110"/>
   <span className="absolute bottom-0 right-0 bg-black/75 px-6 py-5 text-left">
    <span className="block font-display text-[26px] leading-tight text-white">{name}</span>
@@ -20,8 +20,8 @@ export function HealthyHerbs(){
    <h2 className="mt-4 font-display text-5xl leading-[1.15] text-brand sm:text-6xl">Get 10% off<br/>On all Spicy &amp; Herbs</h2>
    <p className="mt-6 max-w-xl leading-relaxed text-white/90">Fresh, aromatic spices and herbs, carefully packed to bring rich, natural flavour to every meal you cook.</p>
    <div className="mt-10 flex flex-wrap gap-4">
-    <a href="#collections" className={`${btn} border-brown text-white hover:bg-brown`}>View more</a>
-    <a href="#products" className={`${btn} border-white text-white hover:bg-brand hover:text-black`}>Shop Now</a>
+    <a href="/collections/all" className={`${btn} border-brown text-white hover:bg-brown`}>View more</a>
+    <a href="/collections/all" className={`${btn} border-white text-white hover:bg-brand hover:text-black`}>Shop Now</a>
    </div>
   </div>
  </section>);
@@ -34,7 +34,7 @@ export function Flavors(){
     <div className="absolute left-5 top-5 right-5 bg-black/85 p-7">
      <h3 className="font-display text-[34px] leading-tight text-brand">The Flavors of Spices</h3>
      <p className="mt-3 text-lg font-medium uppercase leading-snug text-white">50% Flat Offer<br/>All Products</p>
-     <a href="#products" className={`${btn} mt-5 border-brown text-white hover:bg-brown`}>Shop Now</a>
+     <a href="/collections/all" className={`${btn} mt-5 border-brown text-white hover:bg-brown`}>Shop Now</a>
     </div>
    </div>
    <Tile name="Cardamom" img={SH} hue="hue-rotate(20deg)" pos="25% 35%"/>
@@ -57,7 +57,7 @@ export function Selected(){
     <div className="relative z-10 p-9">
      <h3 className="font-display text-[40px] leading-[1.15] text-brown">20% OFF<br/>Selected Products</h3>
      <p className="mt-4 text-lg uppercase leading-snug text-ink">Pay with wallet &amp;<br/><span className="font-bold">Get 50 Cashback</span></p>
-     <a href="#products" className={`${btn} mt-6 border-brown text-ink hover:bg-brown hover:text-white`}>Shop Now</a>
+     <a href="/collections/all" className={`${btn} mt-6 border-brown text-ink hover:bg-brown hover:text-white`}>Shop Now</a>
     </div>
     <img src={BT} alt="" className="absolute bottom-0 left-0 h-[58%] w-full object-cover"/>
    </div>
@@ -72,8 +72,8 @@ export function Offer50(){
    <p className="mt-6 text-6xl font-bold tracking-wide text-brand sm:text-7xl">50% OFF</p>
    <p className="mt-4 text-2xl tracking-[.45em] text-brand">ALL PRODUCTS</p>
    <div className="mt-10 flex flex-wrap justify-center gap-4">
-    <a href="#products" className={`${btn} border-white text-white hover:bg-brand hover:text-black`}>Shop Now</a>
-    <a href="#collections" className={`${btn} border-brown text-white hover:bg-brown`}>View More</a>
+    <a href="/collections/all" className={`${btn} border-white text-white hover:bg-brand hover:text-black`}>Shop Now</a>
+    <a href="/collections/all" className={`${btn} border-brown text-white hover:bg-brown`}>View More</a>
    </div>
   </div>
  </section>);
